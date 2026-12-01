@@ -1,4 +1,4 @@
-# Third-party licenses / Сторонние лицензии — КОД 1.4.5
+# Third-party licenses / Сторонние лицензии — КОД 1.4.7
 
 Inventory with upstream native notices / Перечень с оригинальными нативными уведомлениями.
 The inventory is reconstructed from offline Gradle resolution, not a build lockfile. Proprietary KOD terms do not override third-party licenses.
