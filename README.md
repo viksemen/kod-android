@@ -14,23 +14,9 @@
 - Сквозное шифрование в поддерживаемых чатах; публичные группы и каналы не имеют сквозного шифрования.
 - Светлая и тёмная темы.
 
-## Обновления приложения
-
-- Автоматическая проверка новых версий через GitHub.
-- Ручная проверка в настройках приложения.
-- Проверка контрольной суммы и подписи APK.
-- Установка обновления с подтверждением пользователя.
-
-## Пересылка сообщений
-
-- Пересылка сообщений нескольким получателям.
-- Возможность скрыть исходного отправителя.
-- Управление запретом пересылки.
-- Свайп влево — ответ, вправо — пересылка.
-
 ## Скачать
 
-Официальные сборки: [Releases](../../releases). Android 8.0 или новее. Версия 1.4.7.
+Официальные сборки: [Releases](../../releases). Android 8.0 или новее. Версия 1.4.8.
 
 ## Интерфейс
 
@@ -42,9 +28,14 @@
 
 [Направления развития](ROADMAP.md).
 
+Адрес сервера: `kod.degalo.ru`.
 
 ## English
 
 KOD is an independent Android messenger with private and group chats, channels, calls, file sharing and privacy controls. End-to-end encryption is available in supported chats; public groups and channels are not end-to-end encrypted. Official builds are distributed through [Releases](../../releases). Android 8.0 or later.
 
 This repository is for official binary distribution. Client and server source code are not published. Third-party components retain their respective licenses.
+
+## Android 16 KB
+
+Static APK and native ELF alignment checks passed. Runtime testing on a 16 KB page-size device has not yet been performed.

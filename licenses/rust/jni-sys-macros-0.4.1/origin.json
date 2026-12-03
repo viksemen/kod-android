@@ -1,0 +1,7 @@
+{
+  "crate": "https://static.crates.io/crates/jni-sys-macros/jni-sys-macros-0.4.1.crate",
+  "sha256": "38c0b942f458fe50cdac086d2f946512305e5631e720728f2a61aabcd47a6264",
+  "repository": "jni-rs/jni-sys",
+  "commit": "64d77b7a5f119d7b55b4e2c169a4668067ff59e6",
+  "files": 2
+}
